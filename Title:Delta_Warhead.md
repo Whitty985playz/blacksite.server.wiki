@@ -15,7 +15,7 @@ First, the **C.A.S.S.I.E** System will announce the warhead and the warhead musi
 
 ***C.A.S.S.I.E Warhead Broadcast***
 
-*””*
+*”SITE EVACUATION REQUIRED, CORE SYSTEMS CRITICAL, BY ORDER OF ON-SITE COMMAND, DELTA WARHEAD DETONATION ACTIVATED. DETONATION IN T-60 SECONDS”*
 
 Next, the facility will have a quick blackout, in which the lights will turn a deep orange.
 
