@@ -13,13 +13,10 @@ A number of reasons for this could be:
 
 First, the **C.A.S.S.I.E** System will announce the warhead and the warhead music/alarms begin playing with the song acting as a countdown.
 
-***C.A.S.S.I.E Warhead Broadcast***
-
-https://github.com/user-attachments/assets/892e6195-9470-477d-9fe8-195770f3aa66
-
-
-
+***C.A.S.S.I.E Warhead Broadcast:***
 *”SITE EVACUATION REQUIRED, CORE SYSTEMS CRITICAL, BY ORDER OF ON-SITE COMMAND, DELTA WARHEAD DETONATION ACTIVATED. DETONATION IN T-60 SECONDS”*
+
+https://github.com/user-attachments/assets/b4e261c2-61d2-4801-aeff-215b631d558d
 
 Next, the facility will have a quick blackout, in which the lights will turn a deep orange.
 
