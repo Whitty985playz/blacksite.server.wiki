@@ -12,19 +12,26 @@ A number of reasons for this could be:
 ## Warhead Order
 
 First, the **C.A.S.S.I.E** System will announce the warhead and the warhead music/alarms begin playing with the song acting as a countdown.
+
 ***C.A.S.S.I.E Warhead Broadcast***
+
 *””*
 
 Next, the facility will have a quick blackout, in which the lights will turn a deep orange.
+
 [LIGHTCHANGE.GIF]
 
 After this, all the doors will open and lock.
+
 [DOOROPENING.GIF]
+
 [GATEOPENING.GIF]
+
 [OPENCHECKPOINT.GIF]
 
 ## Precautions
 Before the warhead is activated a member of authorised staff(Being Site Director+ due to them having panel access) will send a broadcast, following the template below:
+
 [BROADCAST.PNG]
 
 ### *Trivia*
