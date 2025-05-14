@@ -10,9 +10,9 @@ A List of scripts includes:
 - Facility Scan
 - Serpent’s Hand Controller
 - GOC Controller
-- No More Foundation
-- Dead Man Switch Improved
-- Delta Warhead - Shut down
+- [No More Foundation](https://github.com/Whitty985playz/SCPSLSE_NMF/wiki)
+- [Dead Man Switch Improved](https://github.com/Whitty985playz/blacksite.server/wiki/Title:DMSI)
+- [Delta Warhead - Shut down](https://github.com/Whitty985playz/blacksite.server/wiki/Title:Delta_Warhead)
 
 To learn about something, just click the text!
 
