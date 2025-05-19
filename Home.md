@@ -15,7 +15,3 @@ A List of scripts includes:
 - [Delta Warhead - Shut down](https://github.com/Whitty985playz/blacksite.server/wiki/Title:Delta_Warhead)
 
 To learn about something, just click the text!
-
-
-is this working?
-
