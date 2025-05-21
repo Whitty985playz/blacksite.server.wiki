@@ -6,8 +6,6 @@ The doors locked for each zone can be seen here:
 - SCP-914
 - SCP-330
 - ##00 - Armory
-- VT00
-- AL0#
 - SCP-173 Containment
 - SCP-173 Armory
 - EX-A
