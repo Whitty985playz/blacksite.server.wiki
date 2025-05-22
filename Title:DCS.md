@@ -36,3 +36,7 @@ After 2 minutes, the Heavy containment zone doors are unlocked(including Gate B)
 After 3 minutes into a round Entrance Zone is unlocked, with the C.A.S.S.I.E system broadcasting the disabling of P-L-1.
 
 Finally, the Surface Zone doors are unlocked 5 minutes into a round with a C.A.S.S.I.E broadcast stating the disabling of P-L-0.
+
+## Showcase Video
+[![Video Could not be accessed.](https://img.youtube.com/vi/Nh5GaKqlg6g/maxresdefault.jpg)](https://www.youtube.com/watch?v=Nh5GaKqlg6g)
+
