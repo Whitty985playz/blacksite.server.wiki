@@ -5,7 +5,7 @@ The Blacksite Repository is a repository where scripts are published from Blacks
 
 A List of scripts includes:
 - Sierra Warhead
-- [Door System Protocol](https://github.com/Whitty985playz/blacksite.server/wiki/Title:DMSI)
+- [Door System Protocol](https://github.com/Whitty985playz/blacksite.server/wiki/Title:DCS)
 - Facility Light Error
 - Facility Scan
 - Serpent’s Hand Controller
